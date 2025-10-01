@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+model-server/.torch_cache/
+model-server/.venv/
+*.pt
+face_classifier2.pkl
+
+# Build artifacts
+.next/
+out/
+
+# Env files
+.env
+.env.local
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Misc
+.DS_Store
+.idea/
+.vscode/
+.cache/
+
+# Supabase cache/artifacts
+.supabase/
+
+# Python env
+.venv/
+
+# Torch cache / checkpoints / weights
+.torch_cache/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx

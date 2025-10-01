@@ -1,0 +1,9 @@
+fastapi
+joblib
+numpy
+pillow
+scikit-learn
+torch
+torchvision
+facenet-pytorch
+uvicorn
